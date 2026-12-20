@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Accessibility Support Modes */
+.a11y-large-font {
+  font-size: 18px;
+}
+
+.a11y-large-font h1 {
+  font-size: 2rem;
+}
+
+.a11y-high-contrast {
+  filter: contrast(1.22);
+}
+
+.a11y-high-contrast button:focus-visible,
+.a11y-high-contrast input:focus-visible,
+.a11y-high-contrast select:focus-visible,
+.a11y-high-contrast textarea:focus-visible,
+.a11y-high-contrast a:focus-visible {
+  outline: 3px solid #facc15 !important;
+  outline-offset: 2px !important;
+}
